@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+<link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="login-body">
+    <main>
+        <section class="hero-section">
+            <div class="hero-title">
+                <h2><i class="fa-solid fa-lock"></i><br>Authentication</h2>
+                <p>Enter Your details</p>
+            </div>
+
+            <!-- action="home.html" means: when Enter is clicked, go to the home page -->
+            <form action="home.html">
+                <label for="username">UserName</label>
+                <input type="text" id="username" placeholder="Enter Your Username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter Your Password" required>
+
+                <div class="input-check">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember Me</label>
+                </div>
+
+                <button type="submit">Enter</button>
+            </form>
+
+            <p class="small-links">
+                <a href="forgot-password.html">Forgot password?</a><br>
+                <a href="signup.html">Don't have an account? Sign up</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>

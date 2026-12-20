@@ -1,0 +1,261 @@
+/* ===== WHOLE PAGE ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+  line-height: 1.6;
+}
+
+a {
+  color: blue;
+}
+
+/* ===== LOGIN PAGE (index.html) ===== */
+.login-body {
+  background-color: black;
+  display: flex;                    /* used to center the white box */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;                /* full height of the screen */
+}
+
+.hero-section {
+  background-color: white;
+  width: 340px;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+.hero-title {
+  text-align: center;
+}
+
+.hero-title h2 {
+  color: #0f3d36;
+  margin: 0;
+}
+
+.hero-title i {
+  font-size: 30px;
+}
+
+.hero-title p {
+  color: blue;
+  font-weight: bold;
+  margin: 10px 0 25px 0;
+}
+
+/* ===== FORMS (used on every page) ===== */
+label {
+  display: block;                   /* label sits on top of the input */
+  color: blue;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="url"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid green;
+  border-radius: 6px;
+  box-sizing: border-box;           /* keeps the input inside the box */
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: navy;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0000b3;
+}
+
+/* Remember Me row */
+.input-check {
+  display: flex;                    /* checkbox and text on one line */
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.input-check label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.small-links {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+/* ===== MENU BAR (nav) ===== */
+header {
+  background-color: navy;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== HERO (home page) ===== */
+.hero {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  margin: 0 0 10px 0;
+}
+
+.btn {
+  display: inline-block;
+  background-color: orange;
+  color: black;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background-color: darkorange;
+}
+
+/* ===== CONTENT AREA ===== */
+.container {
+  max-width: 800px;
+  margin: 0 auto;                   /* center the content */
+  padding: 30px 20px;
+}
+
+.narrow {
+  max-width: 420px;                 /* smaller box for password pages */
+}
+
+.box {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.box h2 {
+  margin-top: 0;
+  color: navy;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Log in and Sign up side by side */
+.two-boxes {
+  display: flex;
+  flex-wrap: wrap;                  /* stack on small screens */
+  gap: 20px;
+}
+
+.two-boxes .box {
+  flex: 1;
+  min-width: 260px;
+}
+
+/* ===== PROFILE ===== */
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;               /* round picture */
+  object-fit: cover;
+  background-color: lightgray;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ===== DROP-DOWN MENU (Account > Log In / Sign Up) ===== */
+header {
+  position: relative;
+  z-index: 10;                      /* keeps the drop-down above the page */
+}
+
+.dropdown {
+  display: inline-block;
+  position: relative;               /* the drop-down box is placed under this */
+  margin: 0 12px;
+}
+
+.dropdown .dropbtn {
+  margin: 0;
+}
+
+/* The hidden box with Log In and Sign Up */
+.dropdown-content {
+  display: none;                    /* hidden until you hover or tap */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 130px;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+.dropdown-content a {
+  display: block;
+  color: navy;
+  padding: 10px 15px;
+  margin: 0;
+}
+
+.dropdown-content a:hover {
+  background-color: #e6e6ff;
+  text-decoration: none;
+}
+
+/* Show the box when the mouse is over Account (or when it is tapped) */
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
